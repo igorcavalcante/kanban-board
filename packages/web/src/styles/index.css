@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Quicksand', sans-serif;
+    background: #1e1e2e;
+    min-height: 100vh;
+    color: #cdd6f4;
+  }
+}
+
+@layer components {
+  .groovy-gradient-text {
+    background: linear-gradient(135deg, #f5e0dc, #f5c2e7, #cba6f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .groovy-card {
+    background: #313244;
+    border: 2px solid #45475a;
+    border-radius: 1rem;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .groovy-card:hover {
+    border-color: #cba6f7;
+    box-shadow: 0 8px 24px rgba(203, 166, 247, 0.12);
+  }
+
+  .groovy-btn {
+    border-radius: 50px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+  }
+
+  .groovy-btn:hover {
+    transform: scale(1.05);
+  }
+
+  .groovy-input {
+    border: 2px solid #45475a;
+    border-radius: 0.75rem;
+    background: #313244;
+    color: #cdd6f4;
+    font-family: 'Quicksand', sans-serif;
+    transition: border-color 0.2s ease;
+  }
+
+  .groovy-input:focus {
+    border-color: #cba6f7;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(203, 166, 247, 0.15);
+  }
+
+  .groovy-input::placeholder {
+    color: #6c7086;
+  }
+
+  .groovy-overlay {
+    background: #313244;
+    border: 3px solid #cba6f7;
+    border-radius: 1rem;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+    transform: rotate(3deg) scale(1.05);
+  }
+}
